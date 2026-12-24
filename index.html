@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Learn the cube</title>
+<meta name="claude:search" content="An interactive course for solving the 3x3 Rubik's Cube in three levels: beginner, intermediate and advanced. Illustrated steps, an animated cube player, a guide to move letters, and a library of F2L, OLL and PLL algorithms with a quiz. Available in English, Spanish, French, Vietnamese and Simplified Chinese. Cobalt blue and yellow with large cube drawings.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="blue">
+  <div class="wrap bar"><a href="#top"><b data-text="brand">Learn the cube</b></a><nav class="scroll"><a href="#moves" data-text="navMoves">Moves</a><a href="#lessons" data-text="navLessons">Lessons</a><a href="#library" data-text="navAlgs">Algorithms</a></nav><select id="lang" data-ia="language" aria-label="Language"></select></div>
+  <div class="wrap hero" id="top">
+    <div class="pick">
+      <h1 data-text="h1">Learn to solve the cube</h1>
+      <p data-text="intro">Pick your level and follow the pictures, from your first solve to the full expert method.</p>
+      <div class="picks" id="picks"></div>
+    </div>
+    <figure class="demo">
+      <div class="stage"><svg id="hero" viewBox="-108 -104 216 216" role="img" data-ia="heroAlt" aria-label="A cube being solved step by step"></svg></div>
+      <figcaption>
+        <p id="phase"></p>
+        <div id="phases" role="group" data-ia="jumpStage" aria-label="Jump to a stage"></div>
+        <div class="row"><button class="btn" id="dplay">Pause</button><button class="btn" id="dreset" data-text="restart">Restart</button></div>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+<main>
+  <section id="moves" class="yellowband"><div class="wrap">
+    <h2 data-text="movesH">Read the moves</h2>
+    <p data-text="moves1">A letter means turn that side a quarter turn clockwise, as if you were looking straight at it. An apostrophe means anticlockwise. A 2 means a half turn. Press any move to see it.</p>
+    <div class="moves" id="movecards"></div>
+    <p data-text="moves2">A lower-case letter turns two layers together: r is the right side plus the middle slice, and f is the front plus the slice behind it.</p>
+  </div></section>
+  <section id="lessons"><div class="wrap">
+    <h2 data-text="navLessons">Lessons</h2>
+    <div class="chips tabs" id="levels" role="group" data-ia="navLessons" aria-label="Lessons"></div>
+    <p id="method"></p>
+    <div class="meter"><i id="bar"></i></div><p id="progress"></p>
+    <div id="lessonlist"></div>
+    <button class="btn solid" id="nextlevel"></button>
+  </div></section>
+  <section id="library" class="tint"><div class="wrap">
+    <h2 data-text="libH">Algorithm library</h2>
+    <p data-text="libP">Hold the cube with yellow on top. Tap a picture to watch it solved, and tick the ones you know.</p>
+    <div class="tools"><div class="chips" id="sets" role="group" data-ia="libH" aria-label="Algorithm library"></div>
+      <input id="find" type="search" data-ip="find" data-ia="find" aria-label="Search name or moves" placeholder="Search name or moves">
+      <label class="check"><input type="checkbox" id="hide"> <span data-text="hide">Hide learned</span></label><button class="btn solid" id="quiz" data-text="quiz">Quiz me</button></div>
+    <p id="setnote"></p>
+    <div class="cases" id="cases"></div>
+  </div></section>
+</main>
+<footer class="wrap"><p data-text="foot">Every picture is drawn by a simulated cube, so it always matches its moves. The cases you tick are remembered in this browser only.</p><p><a href="#top" data-text="top">Back to top</a></p></footer>
+
+<dialog id="player" aria-labelledby="pname">
+  <div class="ptop"><h3 id="pname"></h3><button class="btn" id="pclose" data-text="close">Close</button></div>
+  <svg id="pcube" viewBox="-104 -104 208 208" role="img" data-ia="drag" aria-label="Drag the cube to look around."></svg>
+  <p class="hint" id="pnote" data-text="drag">Drag the cube to look around.</p>
+  <div id="ptoks"></div>
+  <div class="row mid"><button class="btn" id="pback" data-text="back">Back</button><button class="btn solid" id="pplay">Play</button><button class="btn" id="pfwd" data-text="forward">Forward</button><button class="btn" id="prestart" data-text="restart">Restart</button></div>
+  <div class="row mid"><label for="pspeed" data-text="speed">Speed</label><input id="pspeed" type="range" min="1" max="8" step="0.5" value="2"><label class="check" id="plearnw"><input type="checkbox" id="plearn"> <span data-text="learned">Learned</span></label><button class="btn" id="pnextq" data-text="nextQ">Next question</button></div>
+</dialog>
+<script src="engine.js"></script><script src="algs.js"></script><script src="lessons.js"></script><script src="lang/en.js"></script><script src="lang/es.js"></script><script src="lang/fr.js"></script><script src="lang/vi.js"></script><script src="lang/zh.js"></script><script src="app.js"></script>
+</body></html>
