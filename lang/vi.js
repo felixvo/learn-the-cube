@@ -14,9 +14,29 @@ I18N.vi = { label: "Tiếng Việt", ui: {
   note_pll: "Hoán vị tầng cuối: đủ 21 trường hợp đưa các viên cuối về đúng chỗ. Mũi tên cho biết mỗi viên đi đâu. Có thể bạn cần xoay tầng trên thêm một lần cuối.",
   none: "Không có trường hợp nào phù hợp. Hãy xóa từ khóa hoặc hiện các mục đã thuộc.",
   foot: "Mọi hình đều do một khối Rubik mô phỏng vẽ ra nên luôn khớp với công thức. Các mục bạn đánh dấu chỉ được lưu trong trình duyệt này.", top: "Về đầu trang",
-  close: "Đóng", drag: "Kéo khối để nhìn từ các phía.", back: "Lùi", forward: "Tiến", speed: "Tốc độ", nextQ: "Câu tiếp theo", ask: "Công thức nào giải trường hợp này?", show: "Xem đáp án", goMove: "Đến bước {n}: {x}", watch: "Phát: {x}", picture: "{x}, vị trí ban đầu"
+  close: "Đóng", drag: "Kéo khối để nhìn từ các phía.", back: "Lùi", forward: "Tiến", speed: "Tốc độ", nextQ: "Câu tiếp theo", ask: "Công thức nào giải trường hợp này?", show: "Xem đáp án", goMove: "Đến bước {n}: {x}", watch: "Phát: {x}", picture: "{x}, vị trí ban đầu",
+  navFingers: "Ngón tay",
+  fingersH: "Cách cầm khối và dùng ngón tay",
+  gripH: "Tư thế cầm cơ bản",
+  grip1: "Cầm khối bằng hai tay, mặt vàng ở trên. Đặt hai ngón cái (1) ở mặt trước. Đặt ngón trỏ (2), ngón giữa (3) và ngón áp út (4) ở mặt sau, mỗi ngón một tầng, còn ngón út (5) đỡ bên dưới.",
+  grip2: "Cầm bằng đầu ngón tay, không dùng lòng bàn tay, và chỉ giữ vừa đủ chặt. Mọi bước xoay đều bắt đầu từ tư thế này, nên hãy trở về tư thế này sau mỗi bước.",
+  gripTip: "Nếu một tầng bị kẹt, có thể một ngón tay đang tì vào nó. Hãy thả lỏng ngón đó trước khi xoay mạnh hơn.",
+  gripFront: "Nhìn từ phía trước",
+  gripBack: "Nhìn từ phía sau, hơi chếch từ dưới lên",
+  flickH: "Mỗi bước xoay dùng ngón nào",
+  flick1: "Phần thực hiện động tác có màu xanh dương. Bấm vào một ký hiệu để xem. Lúc đầu hãy xoay chậm: xoay trọn và gọn một phần tư vòng quan trọng hơn tốc độ.",
+  flick2: "Đây là thói quen tốt để bắt đầu, không phải quy tắc bắt buộc. Với r, xoay như R nhưng giữ hai lớp. Với x và y, thả lỏng một tay và để tay kia xoay cả khối. Với B, người mới cũng có thể xoay cả khối để mặt sau thành mặt trước.",
+  below: "Nhìn từ bên dưới"
 }, stages: { "White cross": "Chữ thập trắng", "White corners": "Góc trắng", "Middle layer": "Tầng giữa", "Yellow cross": "Chữ thập vàng", "Yellow edges": "Cạnh vàng", "Yellow corners": "Góc vàng", "Cross": "Chữ thập", "First two layers": "Hai tầng đầu", "Yellow face": "Mặt vàng", "Last pieces": "Các viên cuối" },
   basics: { "b-c1": "Trắng hướng sang phải", "b-c2": "Trắng hướng về bạn", "b-c3": "Trắng hướng lên trên", "b-mr": "Đưa cạnh sang phải", "b-ml": "Đưa cạnh sang trái", "b-yx": "Chữ thập vàng", "b-ye": "Khớp cạnh vàng", "b-yc": "Di chuyển góc vàng", "b-yt": "Xoay hướng một góc" },
+  fingers: {
+    R: ["Lật cổ tay phải ra xa bạn. Ngón cái đi từ mặt trước lên mặt trên.", "Lật cổ tay phải về phía bạn. Ngón cái đi từ mặt trước xuống mặt dưới.", "Bắt đầu với ngón cái phải ở mặt dưới, rồi lật ra xa bạn liền một mạch cho đến khi nó ở mặt trên."],
+    L: ["Lật cổ tay trái về phía bạn. Ngón cái đi từ mặt trước xuống mặt dưới.", "Lật cổ tay trái ra xa bạn. Ngón cái đi từ mặt trước lên mặt trên.", "Bắt đầu với ngón cái trái ở mặt trên, rồi lật về phía bạn liền một mạch cho đến khi nó ở mặt dưới."],
+    U: ["Dùng ngón trỏ phải kéo phía sau của tầng trên sang phải.", "Dùng ngón trỏ trái kéo phía sau của tầng trên sang trái.", "Kéo hai lần bằng tay phải: ngón trỏ rồi đến ngón giữa."],
+    D: ["Dùng ngón áp út trái kéo phía sau của tầng dưới sang trái.", "Dùng ngón áp út phải kéo phía sau của tầng dưới sang phải.", "Kéo hai lần bằng tay trái: ngón áp út rồi đến ngón út. Nếu thấy yếu, hãy dùng ngón áp út hai lần."],
+    F: ["Chuyển hai ngón cái xuống mặt dưới. Đưa ngón trỏ phải qua phía trên và đẩy lớp trước xuống ở bên phải.", "Chuyển hai ngón cái xuống mặt dưới. Đưa ngón trỏ trái qua phía trên và đẩy lớp trước xuống ở bên trái.", "Đẩy xuống hai lần ở bên phải: ngón trỏ rồi đến ngón giữa."],
+    B: ["Nhấc các ngón tay khỏi mặt sau. Đưa ngón trỏ trái qua phía trên và đẩy lớp sau xuống ở bên trái.", "Nhấc các ngón tay khỏi mặt sau. Đưa ngón trỏ phải qua phía trên và đẩy lớp sau xuống ở bên phải.", "Đẩy xuống hai lần ở bên trái: ngón trỏ rồi đến ngón giữa."]
+  },
   turns: { U: "Trên", D: "Dưới", R: "Phải", L: "Trái", F: "Trước", B: "Sau", M: "Lớp giữa", r: "Hai lớp bên phải", x: "Cả khối, theo chiều R", y: "Cả khối, theo chiều U" },
   levels: [
     { name: "Cơ bản", method: "Giải từng tầng", sum: "Chưa từng giải Rubik? Hãy bắt đầu ở đây. Bạn hoàn thành từng tầng một với chín công thức ngắn.", lessons: [

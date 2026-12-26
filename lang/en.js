@@ -15,6 +15,26 @@ globalThis.I18N = { en: { label: "English", ui: {
   note_pll: "Permute the last layer: all 21 ways to put the final pieces in place. Arrows show where each piece goes. You may need one last turn of the top.",
   none: "No cases match. Clear the search or show learned cases.",
   foot: "Every picture is drawn by a simulated cube, so it always matches its moves. The cases you tick are remembered in this browser only.", top: "Back to top",
-  close: "Close", drag: "Drag the cube to look around.", back: "Back", forward: "Forward", speed: "Speed", nextQ: "Next question", ask: "Which algorithm solves this?", show: "Show the answer", goMove: "Go to move {n}: {x}", watch: "Play: {x}", picture: "{x}, starting position"
+  close: "Close", drag: "Drag the cube to look around.", back: "Back", forward: "Forward", speed: "Speed", nextQ: "Next question", ask: "Which algorithm solves this?", show: "Show the answer", goMove: "Go to move {n}: {x}", watch: "Play: {x}", picture: "{x}, starting position",
+  navFingers: "Fingers",
+  fingersH: "Hold the cube and use your fingers",
+  gripH: "The home grip",
+  grip1: "Hold the cube in both hands with yellow on top. Rest your thumbs (1) on the front. Put your index (2), middle (3) and ring (4) fingers on the back, one for each layer, and tuck your little fingers (5) underneath.",
+  grip2: "Hold it with your fingertips, not your palms, and only as tightly as you need. Every move starts from this grip, so come back to it after each one.",
+  gripTip: "If a layer sticks, a finger is probably resting on it. Loosen that finger before you turn harder.",
+  gripFront: "From the front",
+  gripBack: "From behind and slightly below",
+  flickH: "A finger for each move",
+  flick1: "The part that does the work is blue. Press a move to watch it. Turn slowly at first: a full, clean quarter turn matters more than speed.",
+  flick2: "These are good starting habits, not rules. For r, turn as for R but grip two layers. For x and y, relax one hand and let the other turn the whole cube. For a B move, beginners can also turn the whole cube so that the back becomes the front.",
+  below: "Seen from below"
 }, stages: {}, basics: {},
+  fingers: {
+    R: ["Roll your right wrist away from you. Your thumb goes from the front to the top.", "Roll your right wrist towards you. Your thumb goes from the front to the bottom.", "Start with your right thumb underneath, then roll away in one motion until it is on top."],
+    L: ["Roll your left wrist towards you. Your thumb goes from the front to the bottom.", "Roll your left wrist away from you. Your thumb goes from the front to the top.", "Start with your left thumb on top, then roll towards you in one motion until it is underneath."],
+    U: ["Pull the back of the top layer to the right with your right index finger.", "Pull the back of the top layer to the left with your left index finger.", "Pull twice with your right hand: index finger, then middle finger."],
+    D: ["Pull the back of the bottom layer to the left with your left ring finger.", "Pull the back of the bottom layer to the right with your right ring finger.", "Pull twice with your left hand: ring finger, then little finger. If that feels weak, use the ring finger twice."],
+    F: ["Move your thumbs underneath. Reach over the top with your right index finger and push the front layer down on the right.", "Move your thumbs underneath. Reach over the top with your left index finger and push the front layer down on the left.", "Push down twice on the right: index finger, then middle finger."],
+    B: ["Take your fingers off the back. Reach over the top with your left index finger and push the back layer down on the left.", "Take your fingers off the back. Reach over the top with your right index finger and push the back layer down on the right.", "Push down twice on the left: index finger, then middle finger."]
+  },
   turns: { U: "Up", D: "Down", R: "Right", L: "Left", F: "Front", B: "Back", M: "Middle slice", r: "Right two layers", x: "Whole cube, like R", y: "Whole cube, like U" } } };

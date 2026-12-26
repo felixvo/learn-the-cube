@@ -36,7 +36,7 @@
     document.documentElement.lang = lang() == 'zh' ? 'zh-Hans' : lang(); document.title = ui('brand');
     document.querySelectorAll('[data-text]').forEach(e => e.textContent = ui(e.dataset.text).replace(/'/g, '’'));
     document.querySelectorAll('[data-ia]').forEach(e => e.setAttribute('aria-label', ui(e.dataset.ia)));
-    $('find').placeholder = ui('find'); $('lang').value = lang(); moveCards(); setLevel(S.level); library();
+    $('find').placeholder = ui('find'); $('lang').value = lang(); moveCards(); fingerCards(); setLevel(S.level); library();
   }
   $('lang').innerHTML = Object.entries(I18N).map(([k, l]) => `<option value="${k}" lang="${k}">${l.label}</option>`).join('');
   $('lang').onchange = e => { S.lang = e.target.value; setLang(); };
@@ -183,6 +183,21 @@
     const s = C.solved(), finish = () => { v.innerHTML = C.draw(C.move(s, t)); setTimeout(() => { if (run == box.run) v.innerHTML = still(box.dataset.m); }, 1100); };
     if (calm) return finish();
     (function a(now) { if (run != box.run) return; const x = (now - t0) / len; if (x >= 1) return finish(); v.innerHTML = C.draw(s, { turn: t, frac: ease(x) }); requestAnimationFrame(a); })(t0);
+  };
+
+  // Home grip and finger cards
+  const HANDS = '-140 -100 280 200', turnNames = m => [m, m + "'", m + '2'];
+  function fingerCards() {
+    $('gripviews').innerHTML = [['gripFront', {}], ['gripBack', { yaw: Math.PI, pitch: -.4 }]].map(([k, o]) => `<figure>${svg(Hands.draw({ ...o, numbers: true }), ui(k), HANDS)}<figcaption>${esc(ui(k))}</figcaption></figure>`).join('');
+    $('flicks').innerHTML = ['R', 'L', 'U', 'D', 'F', 'B'].map(m => `<article data-f="${m}"><h4>${m}: ${esc(turnOf(m))}</h4>${svg(Hands.draw({ move: m }), m + ': ' + W().fingers[m][0], HANDS)}${m == 'D' ? `<p class="hint">${esc(ui('below'))}</p>` : ''}${turnNames(m).map((t, i) => `<div class="flick"><button data-t="${t}" aria-label="${esc(ui('watch', { x: t }))}" aria-pressed="${!i}">${pretty(t)}</button><p>${pretty(W().fingers[m][i])}</p></div>`).join('')}</article>`).join('');
+  }
+  $('flicks').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return; const box = b.closest('[data-f]'), v = box.querySelector('svg'), t = b.dataset.t, run = box.run = (box.run || 0) + 1, len = t.includes('2') ? 1500 : 900;
+    const show = frac => v.innerHTML = Hands.draw({ move: t, frac }), finish = () => { show(1); setTimeout(() => { if (run == box.run) show(0); }, 1000); };
+    box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x == b)); v.setAttribute('aria-label', t + ': ' + W().fingers[box.dataset.f][turnNames(box.dataset.f).indexOf(t)]);
+    if (calm) return finish();
+    show(0); const t0 = performance.now() + 350; // a moment to see where the finger starts
+    (function a(now) { if (run != box.run) return; const x = (now - t0) / len; if (x >= 1) return finish(); if (x > 0) show(ease(x)); requestAnimationFrame(a); })(t0 - 350);
   };
 
   const start = d => { adopt(d); setLang(); requestAnimationFrame(n => { demo.last = n; tick(n); }); };

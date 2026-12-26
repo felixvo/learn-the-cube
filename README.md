@@ -12,6 +12,7 @@ An illustrated website that teaches you to solve the 3x3 Rubik's Cube, from your
   - Advanced: full CFOP, look-ahead and case recognition
 - **Animated cube:** play any sequence one move at a time, and drag the cube to look around it
 - **Move guide:** what R, U', F2 and the other symbols mean, with arrows
+- **Finger guide:** how to hold the cube, and which finger or wrist makes each basic move
 - **Algorithm library:** all 41 F2L, 57 OLL and 21 PLL cases, with search, a quiz and learned marks
 - **Five languages:** English, Spanish, French, Vietnamese and Simplified Chinese
 
@@ -34,6 +35,7 @@ Then go to <http://localhost:8000>.
 | `index.html`, `style.css` | Page structure and styles |
 | `app.js` | Lessons, player, library, quiz and language switching |
 | `engine.js` | Cube simulation and SVG drawing |
+| `hands.js` | Hands, grip and finger positions |
 | `algs.js` | Algorithm library |
 | `lessons.js` | Levels, English lesson text and example solves |
 | `lang/` | English interface text and the full translations |

@@ -8,6 +8,7 @@ for (const [l, T] of Object.entries(I18N)) {
   if (l == 'en') continue; const t = (ok, m) => ok || bad.push(l + ': ' + m);
   for (const k in en.ui) t(T.ui[k] && vars(T.ui[k]) == vars(en.ui[k]), 'ui ' + k); for (const k in T.ui) t(en.ui[k], 'extra ' + k);
   for (const s of stages) t(T.stages[s], 'stage ' + s); for (const [id] of ALGS.basic) t(T.basics[id], id); for (const k in en.turns) t(T.turns[k], 'turn ' + k);
+  for (const k in en.fingers) t(T.fingers?.[k]?.length == 3 && T.fingers[k].every(Boolean), 'fingers ' + k);
   LEVELS.forEach((L, i) => { t(T.levels[i].name && T.levels[i].sum && T.levels[i].method, 'level ' + i); t(T.levels[i].lessons.length == L.lessons.length, 'lesson count ' + i);
     L.lessons.forEach((x, j) => { const [h, p, tip, im] = T.levels[i].lessons[j] || [], at = i + '.' + j + ' ' + x.h;
       t(h && p.length == x.p.length && !!tip == !!x.tip && im.length == (x.im || []).length, 'shape ' + at);

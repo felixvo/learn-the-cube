@@ -14,9 +14,29 @@ I18N.fr = { label: "Français", ui: {
   note_pll: "Permuter la dernière couche : les 21 façons de placer les dernières pièces. Les flèches montrent où va chaque pièce. Il peut rester un dernier tour de la couche du haut.",
   none: "Aucun cas ne correspond. Effacez la recherche ou affichez les cas appris.",
   foot: "Chaque image est dessinée par un cube simulé et correspond donc toujours à ses mouvements. Les cas cochés ne sont mémorisés que dans ce navigateur.", top: "Haut de page",
-  close: "Fermer", drag: "Faites glisser le cube pour en faire le tour.", back: "Précédent", forward: "Suivant", speed: "Vitesse", nextQ: "Question suivante", ask: "Quel algorithme résout ce cas ?", show: "Voir la réponse", goMove: "Aller au mouvement {n} : {x}", watch: "Lecture : {x}", picture: "{x}, position de départ"
+  close: "Fermer", drag: "Faites glisser le cube pour en faire le tour.", back: "Précédent", forward: "Suivant", speed: "Vitesse", nextQ: "Question suivante", ask: "Quel algorithme résout ce cas ?", show: "Voir la réponse", goMove: "Aller au mouvement {n} : {x}", watch: "Lecture : {x}", picture: "{x}, position de départ",
+  navFingers: "Doigts",
+  fingersH: "Tenir le cube et utiliser ses doigts",
+  gripH: "La prise de base",
+  grip1: "Tenez le cube à deux mains, le jaune en haut. Posez les pouces (1) sur la face avant. Placez l’index (2), le majeur (3) et l’annulaire (4) à l’arrière, un par couche, et glissez les auriculaires (5) dessous.",
+  grip2: "Tenez-le du bout des doigts, pas avec les paumes, et sans serrer plus que nécessaire. Chaque mouvement part de cette prise : revenez-y après chacun.",
+  gripTip: "Si une couche bloque, un doigt appuie sans doute dessus. Relâchez-le avant de forcer.",
+  gripFront: "De face",
+  gripBack: "De derrière, légèrement par en dessous",
+  flickH: "Un doigt pour chaque mouvement",
+  flick1: "La partie qui travaille est en bleu. Appuyez sur un mouvement pour le voir. Allez lentement au début : un quart de tour complet et net compte plus que la vitesse.",
+  flick2: "Ce sont de bonnes habitudes pour commencer, pas des règles. Pour r, tournez comme pour R mais en tenant deux couches. Pour x et y, relâchez une main et laissez l’autre tourner tout le cube. Pour un mouvement B, les débutants peuvent aussi tourner tout le cube afin que l’arrière passe devant.",
+  below: "Vu de dessous"
 }, stages: { "White cross": "Croix blanche", "White corners": "Coins blancs", "Middle layer": "Couche du milieu", "Yellow cross": "Croix jaune", "Yellow edges": "Arêtes jaunes", "Yellow corners": "Coins jaunes", "Cross": "Croix", "First two layers": "Deux premières couches", "Yellow face": "Face jaune", "Last pieces": "Dernières pièces" },
   basics: { "b-c1": "Blanc vers la droite", "b-c2": "Blanc vers vous", "b-c3": "Blanc vers le haut", "b-mr": "Arête vers la droite", "b-ml": "Arête vers la gauche", "b-yx": "Croix jaune", "b-ye": "Aligner les arêtes jaunes", "b-yc": "Déplacer les coins jaunes", "b-yt": "Pivoter un coin" },
+  fingers: {
+    R: ["Basculez le poignet droit vers l’avant, loin de vous. Le pouce passe de la face avant au dessus.", "Ramenez le poignet droit vers vous. Le pouce passe de la face avant au dessous.", "Commencez avec le pouce droit dessous, puis basculez loin de vous d’un seul geste jusqu’à ce qu’il soit dessus."],
+    L: ["Ramenez le poignet gauche vers vous. Le pouce passe de la face avant au dessous.", "Basculez le poignet gauche vers l’avant, loin de vous. Le pouce passe de la face avant au dessus.", "Commencez avec le pouce gauche dessus, puis ramenez-le vers vous d’un seul geste jusqu’à ce qu’il soit dessous."],
+    U: ["Tirez l’arrière de la couche du haut vers la droite avec l’index droit.", "Tirez l’arrière de la couche du haut vers la gauche avec l’index gauche.", "Tirez deux fois de la main droite : l’index, puis le majeur."],
+    D: ["Tirez l’arrière de la couche du bas vers la gauche avec l’annulaire gauche.", "Tirez l’arrière de la couche du bas vers la droite avec l’annulaire droit.", "Tirez deux fois de la main gauche : l’annulaire, puis l’auriculaire. Si vous manquez de force, utilisez deux fois l’annulaire."],
+    F: ["Placez les pouces dessous. Passez l’index droit par-dessus et poussez la couche avant vers le bas, côté droit.", "Placez les pouces dessous. Passez l’index gauche par-dessus et poussez la couche avant vers le bas, côté gauche.", "Poussez deux fois vers le bas, côté droit : l’index, puis le majeur."],
+    B: ["Retirez les doigts de l’arrière. Passez l’index gauche par-dessus et poussez la couche arrière vers le bas, côté gauche.", "Retirez les doigts de l’arrière. Passez l’index droit par-dessus et poussez la couche arrière vers le bas, côté droit.", "Poussez deux fois vers le bas, côté gauche : l’index, puis le majeur."]
+  },
   turns: { U: "Haut", D: "Bas", R: "Droite", L: "Gauche", F: "Avant", B: "Arrière", M: "Tranche centrale", r: "Deux couches à droite", x: "Cube entier, comme R", y: "Cube entier, comme U" },
   levels: [
     { name: "Débutant", method: "Couche par couche", sum: "Jamais résolu de cube ? Commencez ici. Vous le construisez une couche à la fois avec neuf courtes séquences.", lessons: [

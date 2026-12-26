@@ -156,5 +156,5 @@
     }
     return o;
   }
-  G.Cube = { SLOTS, INDEX, FACES, MOVES, MASKS, COLORS, key, parse, turns, solved, move, apply, inverse, before, draw, plan };
+  G.Cube = { SLOTS, INDEX, FACES, MOVES, MASKS, COLORS, key, parse, turns, solved, move, apply, inverse, before, spin, camera, draw, plan };
 })(globalThis);

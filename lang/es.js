@@ -14,9 +14,29 @@ I18N.es = { label: "Español", ui: {
   note_pll: "Permutar la última capa: las 21 formas de colocar las piezas finales. Las flechas muestran adónde va cada pieza. Puede que falte un último giro de la capa superior.",
   none: "Ningún caso coincide. Borra la búsqueda o muestra los aprendidos.",
   foot: "Cada imagen la dibuja un cubo simulado, así que siempre coincide con sus giros. Los casos que marcas solo se recuerdan en este navegador.", top: "Volver arriba",
-  close: "Cerrar", drag: "Arrastra el cubo para verlo desde otros lados.", back: "Atrás", forward: "Adelante", speed: "Velocidad", nextQ: "Siguiente pregunta", ask: "¿Qué algoritmo lo resuelve?", show: "Mostrar la respuesta", goMove: "Ir al giro {n}: {x}", watch: "Reproducir: {x}", picture: "{x}, posición inicial"
+  close: "Cerrar", drag: "Arrastra el cubo para verlo desde otros lados.", back: "Atrás", forward: "Adelante", speed: "Velocidad", nextQ: "Siguiente pregunta", ask: "¿Qué algoritmo lo resuelve?", show: "Mostrar la respuesta", goMove: "Ir al giro {n}: {x}", watch: "Reproducir: {x}", picture: "{x}, posición inicial",
+  navFingers: "Dedos",
+  fingersH: "Cómo sujetar el cubo y usar los dedos",
+  gripH: "La posición básica",
+  grip1: "Sujeta el cubo con las dos manos y el amarillo arriba. Apoya los pulgares (1) en la cara frontal. Pon los dedos índice (2), corazón (3) y anular (4) detrás, uno en cada capa, y coloca los meñiques (5) debajo.",
+  grip2: "Sujétalo con las yemas, no con las palmas, y sin apretar más de lo necesario. Todos los giros parten de esta posición, así que vuelve a ella después de cada uno.",
+  gripTip: "Si una capa se atasca, seguramente hay un dedo apoyado en ella. Aflójalo antes de girar con más fuerza.",
+  gripFront: "Desde delante",
+  gripBack: "Desde atrás y un poco por debajo",
+  flickH: "Un dedo para cada giro",
+  flick1: "La parte que trabaja aparece en azul. Pulsa un giro para verlo. Empieza despacio: importa más un cuarto de vuelta completo y limpio que la velocidad.",
+  flick2: "Son buenos hábitos para empezar, no reglas. Para r, gira como en R pero sujetando dos capas. Para x e y, afloja una mano y deja que la otra gire todo el cubo. En un giro B, si estás empezando, también puedes girar todo el cubo para que la cara de atrás quede delante.",
+  below: "Vista desde abajo"
 }, stages: { "White cross": "Cruz blanca", "White corners": "Esquinas blancas", "Middle layer": "Capa central", "Yellow cross": "Cruz amarilla", "Yellow edges": "Aristas amarillas", "Yellow corners": "Esquinas amarillas", "Cross": "Cruz", "First two layers": "Primeras dos capas", "Yellow face": "Cara amarilla", "Last pieces": "Últimas piezas" },
   basics: { "b-c1": "Blanco hacia la derecha", "b-c2": "Blanco hacia ti", "b-c3": "Blanco hacia arriba", "b-mr": "Arista a la derecha", "b-ml": "Arista a la izquierda", "b-yx": "Cruz amarilla", "b-ye": "Emparejar aristas amarillas", "b-yc": "Mover esquinas amarillas", "b-yt": "Rotar una esquina" },
+  fingers: {
+    R: ["Gira la muñeca derecha alejándola de ti. El pulgar pasa del frente a la parte de arriba.", "Gira la muñeca derecha hacia ti. El pulgar pasa del frente a la parte de abajo.", "Empieza con el pulgar derecho debajo y gira alejándolo de ti, en un solo movimiento, hasta que quede arriba."],
+    L: ["Gira la muñeca izquierda hacia ti. El pulgar pasa del frente a la parte de abajo.", "Gira la muñeca izquierda alejándola de ti. El pulgar pasa del frente a la parte de arriba.", "Empieza con el pulgar izquierdo arriba y gira hacia ti, en un solo movimiento, hasta que quede debajo."],
+    U: ["Tira de la parte trasera de la capa superior hacia la derecha con el índice derecho.", "Tira de la parte trasera de la capa superior hacia la izquierda con el índice izquierdo.", "Tira dos veces con la mano derecha: primero el índice y luego el corazón."],
+    D: ["Tira de la parte trasera de la capa inferior hacia la izquierda con el anular izquierdo.", "Tira de la parte trasera de la capa inferior hacia la derecha con el anular derecho.", "Tira dos veces con la mano izquierda: primero el anular y luego el meñique. Si te falta fuerza, usa dos veces el anular."],
+    F: ["Pasa los pulgares debajo. Lleva el índice derecho por encima y empuja la capa frontal hacia abajo por la derecha.", "Pasa los pulgares debajo. Lleva el índice izquierdo por encima y empuja la capa frontal hacia abajo por la izquierda.", "Empuja hacia abajo dos veces por la derecha: primero el índice y luego el corazón."],
+    B: ["Quita los dedos de la parte trasera. Lleva el índice izquierdo por encima y empuja la capa trasera hacia abajo por la izquierda.", "Quita los dedos de la parte trasera. Lleva el índice derecho por encima y empuja la capa trasera hacia abajo por la derecha.", "Empuja hacia abajo dos veces por la izquierda: primero el índice y luego el corazón."]
+  },
   turns: { U: "Arriba", D: "Abajo", R: "Derecha", L: "Izquierda", F: "Frente", B: "Atrás", M: "Capa central", r: "Dos capas derechas", x: "Todo el cubo, como R", y: "Todo el cubo, como U" },
   levels: [
     { name: "Principiante", method: "Capa por capa", sum: "¿Nunca has resuelto un cubo? Empieza aquí. Lo construyes capa por capa con nueve secuencias cortas.", lessons: [

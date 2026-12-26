@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 </head><body>
 <header class="blue">
-  <div class="wrap bar"><a href="#top"><b data-text="brand">Learn the cube</b></a><nav class="scroll"><a href="#moves" data-text="navMoves">Moves</a><a href="#lessons" data-text="navLessons">Lessons</a><a href="#library" data-text="navAlgs">Algorithms</a></nav><select id="lang" data-ia="language" aria-label="Language"></select></div>
+  <div class="wrap bar"><a href="#top"><b data-text="brand">Learn the cube</b></a><nav class="scroll"><a href="#moves" data-text="navMoves">Moves</a><a href="#fingers" data-text="navFingers">Fingers</a><a href="#lessons" data-text="navLessons">Lessons</a><a href="#library" data-text="navAlgs">Algorithms</a></nav><select id="lang" data-ia="language" aria-label="Language"></select></div>
   <div class="wrap hero" id="top">
     <div class="pick">
       <h1 data-text="h1">Learn to solve the cube</h1>
@@ -30,6 +30,19 @@
     <p data-text="moves1">A letter means turn that side a quarter turn clockwise, as if you were looking straight at it. An apostrophe means anticlockwise. A 2 means a half turn. Press any move to see it.</p>
     <div class="moves" id="movecards"></div>
     <p data-text="moves2">A lower-case letter turns two layers together: r is the right side plus the middle slice, and f is the front plus the slice behind it.</p>
+  </div></section>
+  <section id="fingers" class="tint"><div class="wrap">
+    <h2 data-text="fingersH">Hold the cube and use your fingers</h2>
+    <div class="grip"><div>
+      <h3 data-text="gripH">The home grip</h3>
+      <p data-text="grip1"></p>
+      <p data-text="grip2"></p>
+      <p class="tip" data-text="gripTip"></p>
+    </div><div class="pics" id="gripviews"></div></div>
+    <h3 data-text="flickH">A finger for each move</h3>
+    <p data-text="flick1"></p>
+    <div class="flicks" id="flicks"></div>
+    <p data-text="flick2"></p>
   </div></section>
   <section id="lessons"><div class="wrap">
     <h2 data-text="navLessons">Lessons</h2>
@@ -59,5 +72,5 @@
   <div class="row mid"><button class="btn" id="pback" data-text="back">Back</button><button class="btn solid" id="pplay">Play</button><button class="btn" id="pfwd" data-text="forward">Forward</button><button class="btn" id="prestart" data-text="restart">Restart</button></div>
   <div class="row mid"><label for="pspeed" data-text="speed">Speed</label><input id="pspeed" type="range" min="1" max="8" step="0.5" value="2"><label class="check" id="plearnw"><input type="checkbox" id="plearn"> <span data-text="learned">Learned</span></label><button class="btn" id="pnextq" data-text="nextQ">Next question</button></div>
 </dialog>
-<script src="engine.js"></script><script src="algs.js"></script><script src="lessons.js"></script><script src="lang/en.js"></script><script src="lang/es.js"></script><script src="lang/fr.js"></script><script src="lang/vi.js"></script><script src="lang/zh.js"></script><script src="app.js"></script>
+<script src="engine.js"></script><script src="hands.js"></script><script src="algs.js"></script><script src="lessons.js"></script><script src="lang/en.js"></script><script src="lang/es.js"></script><script src="lang/fr.js"></script><script src="lang/vi.js"></script><script src="lang/zh.js"></script><script src="app.js"></script>
 </body></html>
